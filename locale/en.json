@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-promptbox",
+    "description": "A personal prompt library for the DSH composer. Manage prompts from the left sidebar or batch-add a pasted numbered list, then insert one at the caret or explicitly replace the draft from the Prompts button or Cmd/Ctrl+Alt+K. Supports categories, tags, favorites, recent use, saving the current draft as a prompt, and JSON backup. The library stays local and the plugin never sends a message."
+  }
+}
