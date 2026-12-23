@@ -149,6 +149,7 @@ function exportedPrompt(title, content, extra = {}) {
 test('manifests, resources, and inject surfaces match the bundle contract', () => {
   assert.equal(manifest.name, 'dsh-promptbox')
   assert.equal(manifest.type, 'module')
+  assert.equal(manifest.license, 'MIT')
   assert.equal(manifest.exports['.'], './index.js')
   assert.equal(manifest.exports['./client'], './client.js')
   assert.equal(manifest.exports['./icon'], './icon.svg')
@@ -160,6 +161,8 @@ test('manifests, resources, and inject surfaces match the bundle contract', () =
   assert.ok(manifest.files.includes('index.js'))
   assert.ok(manifest.files.includes('library-store.js'))
   assert.ok(manifest.files.includes('library-route.js'))
+  assert.ok(manifest.files.includes('LICENSE'))
+  assert.ok(manifest.files.includes('docs'))
   assert.ok(manifest.files.includes('locale/*.json'))
   const patch = readFileSync(new URL('cordis.patch.yml', root), 'utf8')
   assert.match(patch, /id: dsh-promptbox/)
@@ -172,6 +175,14 @@ test('manifests, resources, and inject surfaces match the bundle contract', () =
   const icon = readFileSync(new URL('icon.svg', root), 'utf8')
   assert.match(icon, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/)
   assert.doesNotMatch(icon, /<script|<text|<style|\son[a-z]+=/i)
+  const license = readFileSync(new URL('LICENSE', root), 'utf8')
+  assert.match(license, /^MIT License\n/)
+  assert.match(license, /Copyright \(c\) 2026 mrsongzhaoyang/)
+  for (const name of ['overview', 'picker']) {
+    const illustration = readFileSync(new URL(`docs/${name}.svg`, root), 'utf8')
+    assert.match(illustration, /<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/)
+    assert.doesNotMatch(illustration, /<script|\son[a-z]+=/i)
+  }
 })
 
 test('the UI never sends a message and only talks to its own owner-only library route', () => {

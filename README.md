@@ -1,6 +1,25 @@
 # dsh-promptbox
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+<p align="center">
+  <img src="docs/overview.svg" alt="dsh-promptbox 功能总览：左侧栏管理提示词，在输入框用提示词按钮或快捷键唤起选择器，插入草稿后由你确认发送" width="100%">
+</p>
+
 `dsh-promptbox` 是 DSH 输入框的个人提示词库。它在左侧栏提供管理页，在会话输入框提供快捷入口，让你把常用提示词一键填进草稿，再自行修改和发送。
+
+- 左侧栏管理 + 批量新建
+- 输入框快捷选择 + 搜索、分类与标签筛选 + 收藏 / 最近
+- 插入到光标处可撤销，替换草稿需确认，**绝不自动发送**
+- Host 文件持久化 + JSON 导入导出
+
+## 快捷选择器
+
+<p align="center">
+  <img src="docs/picker.svg" alt="快捷选择器示意：可按收藏、最近、分类和标签筛选，搜索标题命中优先，列表更紧凑，可一键插入或显式替换草稿" width="100%">
+</p>
+
+快捷选择面板会直接显示标题、分类和正文摘要；支持搜索以及“收藏 / 最近 + 分类 + 标签”的叠加筛选。搜索时标题命中优先，其次是标签、分类和正文；同一条件下保留录入顺序。图片为功能示意图，实际界面以安装版本为准。
 
 ## 使用
 
@@ -45,3 +64,7 @@
 ```sh
 node --test
 ```
+
+## 开源协议
+
+本项目采用 [MIT License](LICENSE) 开源。

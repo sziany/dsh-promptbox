@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">dsh-promptbox 快捷选择器</title>
+  <desc id="desc">输入框中唤起的提示词选择面板，可按收藏、最近、分类与标签筛选，搜索时标题命中优先，一键插入或显式替换草稿。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1120"/>
+      <stop offset="1" stop-color="#101b2e"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#020712" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" rx="26" fill="url(#bg)"/>
+  <circle cx="1140" cy="40" r="200" fill="#356cff" opacity="0.1"/>
+  <circle cx="30" cy="750" r="170" fill="#3b82f6" opacity="0.08"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+    <!-- Picker window -->
+    <rect x="48" y="52" width="826" height="652" rx="22" fill="#111a2c" stroke="#2b4162" stroke-width="1.3" filter="url(#shadow)"/>
+    <text x="78" y="102" fill="#f1f6ff" font-size="24" font-weight="700">插入提示词</text>
+    <text x="78" y="123" fill="#7f93b2" font-size="12.5">选择一条提示词，填入当前输入框</text>
+    <rect x="690" y="72" width="144" height="27" rx="13.5" fill="#17263e" stroke="#2c456a"/>
+    <text x="762" y="90" text-anchor="middle" fill="#b3c9ee" font-size="11">⌘⌥K / Ctrl+Alt+K</text>
+    <path d="m820 78 12 12m0-12-12 12" stroke="#8fa4c4" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Search -->
+    <rect x="78" y="139" width="768" height="44" rx="11" fill="#0b1424" stroke="#2a4164"/>
+    <circle cx="100" cy="160" r="6" fill="none" stroke="#8197b8" stroke-width="1.6"/>
+    <path d="m105 165 5 5" stroke="#8197b8" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="120" y="166" fill="#7f93b2" font-size="15">搜索标题、正文、分类或标签…</text>
+
+    <!-- Filters -->
+    <g transform="translate(78 196)">
+      <rect width="56" height="32" rx="8" fill="#2a4d86" stroke="#4775bd"/>
+      <text x="28" y="21" text-anchor="middle" fill="#e3edff" font-size="12.5">全部</text>
+      <rect x="62" width="56" height="32" rx="8" fill="#162338" stroke="#243a59"/>
+      <text x="90" y="21" text-anchor="middle" fill="#a8bcdb" font-size="12.5">收藏</text>
+      <rect x="124" width="56" height="32" rx="8" fill="#162338" stroke="#243a59"/>
+      <text x="152" y="21" text-anchor="middle" fill="#a8bcdb" font-size="12.5">最近</text>
+      <rect x="196" width="120" height="32" rx="8" fill="#162338" stroke="#2a4164"/>
+      <text x="212" y="21" fill="#a8bcdb" font-size="12">全部分类</text>
+      <path d="m296 14 5 5 5-5" fill="none" stroke="#8da5c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="324" width="120" height="32" rx="8" fill="#162338" stroke="#2a4164"/>
+      <text x="340" y="21" fill="#a8bcdb" font-size="12">全部标签</text>
+      <path d="m424 14 5 5 5-5" fill="none" stroke="#8da5c8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="460" y="21" fill="#6f86a8" font-size="11.5">与搜索条件叠加</text>
+    </g>
+
+    <!-- Row 1 -->
+    <rect x="78" y="244" width="768" height="96" rx="12" fill="#18263d" stroke="#36547d"/>
+    <text x="100" y="274" fill="#f1f6ff" font-size="17" font-weight="600">从第一性原理定位根因</text>
+    <rect x="318" y="259" width="46" height="22" rx="11" fill="#1b3d57"/>
+    <text x="341" y="274" text-anchor="middle" fill="#8ed9ef" font-size="11">分析</text>
+    <text x="100" y="300" fill="#94a9c8" font-size="13">从第一性原理出发，找到最本质原因，修复一下。</text>
+    <text x="100" y="322" fill="#6e85a6" font-size="11.5">插入到打开面板时的光标处，已有草稿会保留。</text>
+    <text x="646" y="300" text-anchor="middle" fill="#f2bf5a" font-size="25">★</text>
+    <rect x="684" y="268" width="62" height="36" rx="9" fill="#263d61" stroke="#456b9f"/>
+    <text x="715" y="291" text-anchor="middle" fill="#dce9ff" font-size="13">插入</text>
+    <rect x="752" y="268" width="80" height="36" rx="9" fill="transparent" stroke="transparent"/>
+    <text x="792" y="291" text-anchor="middle" fill="#a5b9d5" font-size="13">替换草稿</text>
+
+    <!-- Row 2 -->
+    <rect x="78" y="350" width="768" height="96" rx="12" fill="#121d31" stroke="#263c5a"/>
+    <text x="100" y="380" fill="#e9f1ff" font-size="17" font-weight="600">方案推演：考虑二阶影响</text>
+    <rect x="338" y="365" width="46" height="22" rx="11" fill="#2c2b54"/>
+    <text x="361" y="380" text-anchor="middle" fill="#b8b5ff" font-size="11">方案</text>
+    <text x="100" y="406" fill="#94a9c8" font-size="13">继续推演二阶、三阶影响，关注复杂度与长期维护成本。</text>
+    <text x="100" y="428" fill="#6e85a6" font-size="11.5">用标题、标签和正文中的关键词搜索，标题命中排更前。</text>
+    <text x="646" y="406" text-anchor="middle" fill="#8198b9" font-size="25">☆</text>
+    <rect x="684" y="374" width="62" height="36" rx="9" fill="#263d61" stroke="#456b9f"/>
+    <text x="715" y="397" text-anchor="middle" fill="#dce9ff" font-size="13">插入</text>
+    <text x="792" y="397" text-anchor="middle" fill="#a5b9d5" font-size="13">替换草稿</text>
+
+    <!-- Row 3 -->
+    <rect x="78" y="456" width="768" height="96" rx="12" fill="#121d31" stroke="#263c5a"/>
+    <text x="100" y="486" fill="#e9f1ff" font-size="17" font-weight="600">代码审查清单</text>
+    <rect x="262" y="471" width="46" height="22" rx="11" fill="#193c3a"/>
+    <text x="285" y="486" text-anchor="middle" fill="#82d7b5" font-size="11">编程</text>
+    <text x="100" y="512" fill="#94a9c8" font-size="13">先读上下文，再检查边界、并发与回归风险。</text>
+    <text x="100" y="534" fill="#6e85a6" font-size="11.5">没有额外的标签行，一屏可以看见更多提示词。</text>
+    <text x="646" y="512" text-anchor="middle" fill="#8198b9" font-size="25">☆</text>
+    <rect x="684" y="480" width="62" height="36" rx="9" fill="#263d61" stroke="#456b9f"/>
+    <text x="715" y="503" text-anchor="middle" fill="#dce9ff" font-size="13">插入</text>
+    <text x="792" y="503" text-anchor="middle" fill="#a5b9d5" font-size="13">替换草稿</text>
+
+    <!-- Footer -->
+    <line x1="78" y1="577" x2="846" y2="577" stroke="#22344f"/>
+    <rect x="78" y="598" width="220" height="36" rx="10" fill="#17263e" stroke="#2b4163"/>
+    <text x="188" y="621" text-anchor="middle" fill="#b8cbe8" font-size="12.5">＋ 把当前输入保存为提示词</text>
+    <rect x="308" y="598" width="124" height="36" rx="10" fill="#17263e" stroke="#2b4163"/>
+    <text x="370" y="621" text-anchor="middle" fill="#a9bddb" font-size="12.5">管理提示词库</text>
+    <text x="846" y="621" text-anchor="end" fill="#6f86a8" font-size="11.5">↑↓ 选择 · Enter 插入 · Esc 关闭</text>
+    <text x="78" y="670" fill="#6880a3" font-size="11.5">蓝色高亮行表示当前键盘选项；也可直接点击“插入”或显式“替换草稿”。</text>
+
+    <!-- Right annotations -->
+    <line x1="906" y1="106" x2="906" y2="652" stroke="#20314c"/>
+    <text x="932" y="130" fill="#96b2e2" font-size="12" font-weight="600" letter-spacing="1.5">更容易找，也选得更快</text>
+    <text x="932" y="171" fill="#f0f5ff" font-size="21" font-weight="700">快捷选择器的几处改进</text>
+
+    <g transform="translate(932 214)">
+      <rect width="22" height="22" rx="7" fill="#20365b"/>
+      <text x="11" y="16" text-anchor="middle" fill="#a9c9ff" font-size="12">1</text>
+      <text x="32" y="16" fill="#e7f0ff" font-size="14.5" font-weight="600">分类 / 标签筛选</text>
+      <text x="32" y="37" fill="#8399b9" font-size="12">可与收藏、最近、搜索叠加使用</text>
+    </g>
+    <g transform="translate(932 290)">
+      <rect width="22" height="22" rx="7" fill="#20365b"/>
+      <text x="11" y="16" text-anchor="middle" fill="#a9c9ff" font-size="12">2</text>
+      <text x="32" y="16" fill="#e7f0ff" font-size="14.5" font-weight="600">搜索按相关度排序</text>
+      <text x="32" y="37" fill="#8399b9" font-size="12">标题命中优先，其次是标签、分类与正文</text>
+    </g>
+    <g transform="translate(932 366)">
+      <rect width="22" height="22" rx="7" fill="#20365b"/>
+      <text x="11" y="16" text-anchor="middle" fill="#a9c9ff" font-size="12">3</text>
+      <text x="32" y="16" fill="#e7f0ff" font-size="14.5" font-weight="600">列表更紧凑</text>
+      <text x="32" y="37" fill="#8399b9" font-size="12">去掉重复的标签行，一屏展示更多条目</text>
+    </g>
+    <g transform="translate(932 442)">
+      <rect width="22" height="22" rx="7" fill="#20365b"/>
+      <text x="11" y="16" text-anchor="middle" fill="#a9c9ff" font-size="12">4</text>
+      <text x="32" y="16" fill="#e7f0ff" font-size="14.5" font-weight="600">顺序稳定可预期</text>
+      <text x="32" y="37" fill="#8399b9" font-size="12">同条件下保留录入顺序，不再被拼音打乱</text>
+    </g>
+    <g transform="translate(932 518)">
+      <rect width="22" height="22" rx="7" fill="#20365b"/>
+      <text x="11" y="16" text-anchor="middle" fill="#a9c9ff" font-size="12">5</text>
+      <text x="32" y="16" fill="#e7f0ff" font-size="14.5" font-weight="600">收藏置顶，最近使用</text>
+      <text x="32" y="37" fill="#8399b9" font-size="12">常用的选中星标，下次直接进“收藏”</text>
+    </g>
+
+    <rect x="932" y="604" width="210" height="57" rx="13" fill="#14233c" stroke="#2b4469"/>
+    <text x="948" y="628" fill="#c4d8f8" font-size="12">提示：把常用提示词拆成</text>
+    <text x="948" y="647" fill="#c4d8f8" font-size="12">更细的分类和标签，会更好搜。</text>
+  </g>
+</svg>

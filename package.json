@@ -2,6 +2,15 @@
   "name": "dsh-promptbox",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrsongzhaoyang/dsh-promptbox.git"
+  },
+  "homepage": "https://github.com/mrsongzhaoyang/dsh-promptbox#readme",
+  "bugs": {
+    "url": "https://github.com/mrsongzhaoyang/dsh-promptbox/issues"
+  },
   "type": "module",
   "description": "A local prompt library for the DeepSeek Harness composer.",
   "exports": {
@@ -17,6 +26,8 @@
     "library-store.js",
     "library-route.js",
     "cordis.patch.yml",
+    "LICENSE",
+    "docs",
     "locale/*.json",
     "icon.svg",
     "README.md"
