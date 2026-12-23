@@ -5,11 +5,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mrsongzhaoyang/dsh-promptbox.git"
+    "url": "git+https://github.com/sziany/dsh-promptbox.git"
   },
-  "homepage": "https://github.com/mrsongzhaoyang/dsh-promptbox#readme",
+  "homepage": "https://github.com/sziany/dsh-promptbox#readme",
   "bugs": {
-    "url": "https://github.com/mrsongzhaoyang/dsh-promptbox/issues"
+    "url": "https://github.com/sziany/dsh-promptbox/issues"
   },
   "type": "module",
   "description": "A local prompt library for the DeepSeek Harness composer.",

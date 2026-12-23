@@ -177,7 +177,7 @@ test('manifests, resources, and inject surfaces match the bundle contract', () =
   assert.doesNotMatch(icon, /<script|<text|<style|\son[a-z]+=/i)
   const license = readFileSync(new URL('LICENSE', root), 'utf8')
   assert.match(license, /^MIT License\n/)
-  assert.match(license, /Copyright \(c\) 2026 mrsongzhaoyang/)
+  assert.match(license, /Copyright \(c\) 2026 sziany/)
   for (const name of ['overview', 'picker']) {
     const illustration = readFileSync(new URL(`docs/${name}.svg`, root), 'utf8')
     assert.match(illustration, /<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/)
