@@ -19,7 +19,7 @@ function loadPlugin() {
   if (!globalThis.crypto) globalThis.crypto = webcrypto
   new Function('window', source)(window)
   assert.ok(definition)
-  assert.equal(definition.id, 'dsh-promptbox')
+  assert.equal(definition.id, '@sziany/dsh-promptbox')
   const react = {
     createElement() {},
     useState() {},
@@ -147,7 +147,7 @@ function exportedPrompt(title, content, extra = {}) {
 }
 
 test('manifests, resources, and inject surfaces match the bundle contract', () => {
-  assert.equal(manifest.name, 'dsh-promptbox')
+  assert.equal(manifest.name, '@sziany/dsh-promptbox')
   assert.equal(manifest.type, 'module')
   assert.equal(manifest.license, 'MIT')
   assert.equal(manifest.exports['.'], './index.js')
@@ -166,7 +166,7 @@ test('manifests, resources, and inject surfaces match the bundle contract', () =
   assert.ok(manifest.files.includes('locale/*.json'))
   const patch = readFileSync(new URL('cordis.patch.yml', root), 'utf8')
   assert.match(patch, /id: dsh-promptbox/)
-  assert.match(patch, /name: dsh-promptbox/)
+  assert.match(patch, /name: '@sziany\/dsh-promptbox'/)
   for (const locale of ['en', 'zh']) {
     const meta = JSON.parse(readFileSync(new URL(`locale/${locale}.json`, root), 'utf8'))
     assert.equal(meta.meta.title, 'dsh-promptbox')

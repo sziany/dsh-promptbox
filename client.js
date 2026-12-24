@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-promptbox',
+  id: '@sziany/dsh-promptbox',
   factory(require) {
     const React = require('react')
     const ReactDOM = require('react-dom')
