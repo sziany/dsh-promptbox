@@ -1,8 +1,15 @@
 {
   "name": "dsh-promptbox",
   "version": "0.1.0",
-  "private": true,
+  "author": "sziany",
   "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "prompt-library",
+    "prompts"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sziany/dsh-promptbox.git"
@@ -12,7 +19,10 @@
     "url": "https://github.com/sziany/dsh-promptbox/issues"
   },
   "type": "module",
-  "description": "A local prompt library for the DeepSeek Harness composer.",
+  "description": "A local prompt library for the DeepSeek Harness composer with sidebar management, batch add, search and filters, favorites, and a shortcut picker.",
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
