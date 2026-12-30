@@ -1,6 +1,6 @@
 {
   "name": "@sziany/dsh-promptbox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "sziany",
   "license": "MIT",
   "keywords": [
@@ -47,7 +47,7 @@
     "test": "node --test"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.2"
   },
   "dsh": {
     "bundle": {

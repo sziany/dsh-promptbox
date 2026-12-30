@@ -55,7 +55,7 @@
 
 ## 安装
 
-在 DSH 的 **插件（Plugins）** 页面选择 **添加插件（Add plugin）**，选择本目录即可。插件要求 DSH `^0.3.0-rc.4`。
+在 DSH 的 **插件（Plugins）** 页面选择 **添加插件（Add plugin）**，选择本目录即可；也可以直接安装 npm 包 `@sziany/dsh-promptbox`。插件要求 DSH `^0.4.0-rc.2`。
 
 ## 开发
 

@@ -156,7 +156,7 @@ test('manifests, resources, and inject surfaces match the bundle contract', () =
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(manifest.dsh.client.platform, 'web')
   assert.equal(manifest.dsh.client.immediately, true)
-  assert.equal(manifest.engines.dsh, '^0.3.0-rc.4')
+  assert.equal(manifest.engines.dsh, '^0.4.0-rc.2')
   assert.ok(manifest.files.includes('client.js'))
   assert.ok(manifest.files.includes('index.js'))
   assert.ok(manifest.files.includes('library-store.js'))
